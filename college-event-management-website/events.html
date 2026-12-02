@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Events | CampusConnect</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header class="navbar"><a class="brand" href="index.html"><span class="brand-mark">C</span> CampusConnect</a><nav id="mainNav"><a href="index.html">Home</a><a class="active" href="events.html">Events</a><a href="gallery.html">Gallery</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav><div class="nav-actions"><a class="login-link" href="login.html">Student Login</a><a class="btn small" href="events.html">Register Now</a><button class="menu-btn" onclick="toggleMenu()">☰</button></div></header>
+<main>
+<section class="page-hero"><span class="eyebrow">EVENT CALENDAR</span><h1>Discover your next experience.</h1><p>Workshops, competitions, cultural programs and more — all in one place.</p></section>
+<section class="section">
+<div class="filterbar"><input id="eventSearch" oninput="renderEvents()" placeholder="🔎 Search events..."><select id="categoryFilter" onchange="renderEvents()"><option value="all">All categories</option><option>Technology</option><option>Cultural</option><option>Sports</option><option>Workshop</option><option>Career</option></select><select id="dateFilter" onchange="renderEvents()"><option value="all">Any date</option><option value="upcoming">Upcoming</option></select></div>
+<div class="event-grid" id="eventList"></div>
+</section></main>
+<footer class="footer"><div><a class="brand" href="index.html"><span class="brand-mark">C</span> CampusConnect</a><p>Your digital campus event companion.</p></div><div><h4>Quick links</h4><a href="events.html">Events</a><a href="gallery.html">Gallery</a><a href="about.html">About</a></div><div><h4>Students</h4><a href="login.html">Login</a><a href="contact.html">Support</a></div><div><h4>Stay updated</h4><p>Get campus event alerts.</p></div></footer>
+<div id="toast" class="toast"></div><script src="js/script.js"></script></body></html>
